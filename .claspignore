@@ -1,0 +1,10 @@
+node_modules/**
+docs/**
+.github/**
+.vscode/**
+.git/**
+README.md
+LICENSE
+package.json
+.editorconfig
+.eslintrc.json
